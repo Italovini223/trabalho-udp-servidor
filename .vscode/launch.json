@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run udp.Servidor",
+      "request": "launch",
+      "mainClass": "udp.Servidor",
+      "classPaths": [
+        "${workspaceFolder}/bin"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

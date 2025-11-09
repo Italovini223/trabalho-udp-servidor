@@ -1,0 +1,25 @@
+[2025-11-09 13:23:53] INICIO 0.0.0.0:1500 -> Servidor iniciado na porta 1500
+[2025-11-09 13:32:32] INICIO 0.0.0.0:1500 -> Servidor iniciado na porta 1500
+[2025-11-09 13:43:33] INICIO 0.0.0.0:1500 -> Servidor iniciado na porta 1500
+[2025-11-09 13:44:21] INICIO 0.0.0.0:1500 -> Servidor iniciado na porta 1500
+[2025-11-09 13:44:28] REGISTER 127.0.0.1:50927 -> Cliente registrado para notificaÃ§Ãµes
+[2025-11-09 13:44:28] LIST 127.0.0.1:50927 -> Enviada lista de arquivos
+[2025-11-09 13:44:28] ERRO 127.0.0.1:50927 -> ExceÃ§Ã£o: For input string: "Sequence: 0"
+[2025-11-09 13:44:30] ERRO 127.0.0.1:50927 -> ExceÃ§Ã£o: For input string: "Sequence: 0"
+[2025-11-09 13:44:32] DOWNLOAD_FAIL 127.0.0.1:50927 -> Arquivo nÃ£o encontrado: Filename: client_test_auto.txt
+[2025-11-09 13:57:57] REGISTER 127.0.0.1:61944 -> Cliente registrado para notificaÃ§Ãµes
+[2025-11-09 13:57:57] LIST 127.0.0.1:61944 -> Enviada lista de arquivos
+[2025-11-09 13:57:57] UPLOAD_CHUNK 127.0.0.1:61944 -> Recebido chunk 1/1 para client_test_auto.txt (32 bytes)
+[2025-11-09 13:57:57] UPLOAD_COMPLETE server:0 -> Arquivo salvo: client_test_auto.txt
+[2025-11-09 13:57:57] ACK_SEND 127.0.0.1:61944 -> ACK enviado para client_test_auto.txt seq=0
+[2025-11-09 13:57:57] NOTIFY server:1500 -> Notificados: client_test_auto.txt (UPLOAD)
+[2025-11-09 13:57:57] GETCHUNK 127.0.0.1:61944 -> Enviado chunk 0 de client_test_auto.txt
+[2025-11-09 13:57:57] DOWNLOAD 127.0.0.1:61944 -> Enviado arquivo: client_test_auto.txt
+[2025-11-09 14:00:06] REGISTER 127.0.0.1:60961 -> Cliente registrado para notificaÃ§Ãµes
+[2025-11-09 14:00:07] LIST 127.0.0.1:60961 -> Enviada lista de arquivos
+[2025-11-09 14:00:07] UPLOAD_CHUNK 127.0.0.1:60961 -> Recebido chunk 1/1 para client_test_auto.txt (32 bytes)
+[2025-11-09 14:00:07] UPLOAD_COMPLETE server:0 -> Arquivo salvo: client_test_auto.txt
+[2025-11-09 14:00:07] ACK_SEND 127.0.0.1:60961 -> ACK enviado para client_test_auto.txt seq=0
+[2025-11-09 14:00:07] NOTIFY server:1500 -> Notificados: client_test_auto.txt (UPLOAD)
+[2025-11-09 14:00:07] GETCHUNK 127.0.0.1:60961 -> Enviado chunk 0 de client_test_auto.txt
+[2025-11-09 14:00:07] DOWNLOAD 127.0.0.1:60961 -> Enviado arquivo: client_test_auto.txt
